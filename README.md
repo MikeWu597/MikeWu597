@@ -8,3 +8,5 @@
 🎮️A Minecrafter: https://mc.agatha.org.cn/
 
 🗓️A blogger: https://hyp.ink/
+
+📖 [CV (PDF)](cv.pdf)
